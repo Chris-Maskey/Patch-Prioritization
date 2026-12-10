@@ -47,7 +47,7 @@ Vulnerability records come from [OSV](https://osv.dev) (PyPI ecosystem: PyPI Adv
 
 ## Run
 
-Requires [uv](https://docs.astral.sh/uv/). The code is Python, so there is no compile step: uv installs Python 3.13, `cvss==3.6`, `matplotlib`, and `scipy` on the first run.
+Requires [uv](https://docs.astral.sh/uv/). The code is Python, so there is no compile step: uv installs Python 3.13, `cvss==3.6`, `matplotlib`, and `scipy` on the first run. Use macOS or Linux (on Windows, use WSL), because the benchmark runner uses Unix process controls. We tested it on macOS.
 
 ```sh
 uv run check_data.py --self-test          # audit rules self-test
